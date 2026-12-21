@@ -1,0 +1,34 @@
+appId: app.bandmate.desktop
+productName: Bandmate
+directories:
+  buildResources: build
+  output: dist
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!tests/*'
+  - '!{electron.vite.config.ts,vitest.config.mts,playwright.config.ts,drizzle.config.ts,postcss.config.cjs}'
+  - '!{eslint.config.mjs,.prettierrc,.prettierignore,.editorconfig,.nvmrc,README.md}'
+  - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}'
+  - '!{test-results,playwright-report}/*'
+# better-sqlite3 ships prebuilt Node-API binaries that work in Electron as-is: no native rebuild.
+npmRebuild: false
+asarUnpack:
+  - '**/*.node'
+linux:
+  # Add `deb` once package.json has an author email (the .deb format requires a maintainer address).
+  target:
+    - AppImage
+  category: Office
+  artifactName: ${productName}-${version}-${arch}.${ext}
+win:
+  target:
+    - nsis
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: ${productName}-${version}-setup.${ext}
+mac:
+  target:
+    - dmg
+  category: public.app-category.productivity

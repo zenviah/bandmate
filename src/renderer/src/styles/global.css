@@ -1,0 +1,31 @@
+/* App-wide rules and design variables. Component styles live in each component's .module.css.
+   Mantine's own CSS is imported as a cascade layer, so these unlayered rules always win. */
+
+:root {
+  --app-navbar-width: 15rem;
+  --app-content-max-width: 72rem;
+  --app-lyrics-font: ui-monospace, 'SFMono-Regular', 'DejaVu Sans Mono', Menlo, Consolas, monospace;
+}
+
+:root[data-mantine-color-scheme='light'] {
+  --app-page-background: var(--mantine-color-gray-0);
+  --app-navbar-background: var(--mantine-color-white);
+  --app-row-hover: var(--mantine-color-gray-0);
+}
+
+:root[data-mantine-color-scheme='dark'] {
+  --app-page-background: var(--mantine-color-dark-8);
+  --app-navbar-background: var(--mantine-color-dark-7);
+  --app-row-hover: var(--mantine-color-dark-6);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--app-page-background);
+}

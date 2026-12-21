@@ -1,0 +1,19 @@
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--mantine-spacing-xs);
+  padding: var(--mantine-spacing-xl);
+  text-align: center;
+  border: 1px dashed var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-md);
+}
+
+.title {
+  font-weight: 600;
+}
+
+.message {
+  max-width: 28rem;
+  color: var(--mantine-color-dimmed);
+}

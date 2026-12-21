@@ -1,0 +1,66 @@
+.search {
+  max-width: 24rem;
+}
+
+.table {
+  background-color: var(--mantine-color-body);
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-md);
+  border-collapse: separate;
+  overflow: hidden;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.filesColumn {
+  width: 6rem;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--mantine-spacing-md);
+}
+
+.lyrics {
+  font-family: var(--app-lyrics-font);
+  line-height: 1.5;
+}
+
+.files {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.file {
+  display: flex;
+  align-items: center;
+  gap: var(--mantine-spacing-sm);
+  padding: var(--mantine-spacing-xs) 0;
+
+  & + & {
+    border-top: 1px solid var(--mantine-color-default-border);
+  }
+}
+
+.fileIcon {
+  flex-shrink: 0;
+  color: var(--mantine-color-dimmed);
+}
+
+.fileText {
+  flex: 1;
+  min-width: 0;
+}
+
+.fileName {
+  overflow: hidden;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

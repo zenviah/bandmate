@@ -1,0 +1,67 @@
+.table {
+  background-color: var(--mantine-color-body);
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-md);
+  border-collapse: separate;
+  overflow: hidden;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.frequencyColumn {
+  width: 7rem;
+}
+
+.actionsColumn {
+  width: 5.5rem;
+}
+
+.proficiency {
+  margin-left: rem(6px);
+  padding-left: rem(6px);
+  border-left: 1px solid currentColor;
+  font-weight: 700;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--mantine-spacing-md);
+  align-items: start;
+}
+
+.sectionLabel {
+  font-size: var(--mantine-font-size-sm);
+  font-weight: 500;
+}
+
+.roleGrid {
+  display: grid;
+  grid-template-columns: 1fr 8rem;
+  gap: var(--mantine-spacing-xs) var(--mantine-spacing-md);
+  align-items: center;
+  max-height: 22rem;
+  padding: var(--mantine-spacing-sm) var(--mantine-spacing-md);
+  overflow-y: auto;
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-md);
+}
+
+.gridHeading {
+  font-size: var(--mantine-font-size-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--mantine-color-dimmed);
+}

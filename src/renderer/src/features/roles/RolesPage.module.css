@@ -1,0 +1,49 @@
+.addForm {
+  display: flex;
+  gap: var(--mantine-spacing-sm);
+  max-width: 32rem;
+}
+
+.addInput {
+  flex: 1;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  max-width: 32rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background-color: var(--mantine-color-body);
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-md);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--mantine-spacing-sm);
+  min-height: rem(48px);
+  padding: var(--mantine-spacing-xs) var(--mantine-spacing-md);
+
+  & + & {
+    border-top: 1px solid var(--mantine-color-default-border);
+  }
+}
+
+.name {
+  font-weight: 500;
+}
+
+.renameForm {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--mantine-spacing-xs);
+}
+
+.renameInput {
+  flex: 1;
+}

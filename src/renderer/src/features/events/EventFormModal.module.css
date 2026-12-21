@@ -1,0 +1,48 @@
+.twoColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--mantine-spacing-md);
+}
+
+.repeatBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mantine-spacing-md);
+  padding: var(--mantine-spacing-md);
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-md);
+}
+
+.inlineRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--mantine-spacing-sm);
+}
+
+.intervalInput {
+  width: 5rem;
+}
+
+.untilInput {
+  min-width: 12rem;
+}
+
+.weekdays {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--mantine-spacing-xs);
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  gap: rem(2px);
+  padding: var(--mantine-spacing-sm) var(--mantine-spacing-md);
+  background-color: var(--mantine-primary-color-light);
+  border-radius: var(--mantine-radius-md);
+}
+
+.previewSchedule {
+  font-weight: 600;
+}

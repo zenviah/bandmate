@@ -1,0 +1,39 @@
+.table {
+  background-color: var(--mantine-color-body);
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-md);
+  border-collapse: separate;
+  overflow: hidden;
+}
+
+.dateColumn {
+  width: 11rem;
+}
+
+.timeColumn {
+  width: 5rem;
+}
+
+.songsColumn {
+  width: 7rem;
+}
+
+.dateLink {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.skipped {
+  opacity: 0.55;
+}
+
+.songsCell {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--mantine-spacing-xs);
+  white-space: nowrap;
+}
+
+.notesIcon {
+  color: var(--mantine-color-dimmed);
+}
